@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 36" width="132" height="36" fill="none" role="img" aria-label="找机场">
+  <rect x="1" y="2" width="32" height="32" rx="8" fill="#343B72"/>
+  <path d="M8 11H24L10 25H26" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="8" cy="11" r="2" fill="#EBCB61"/>
+  <circle cx="26" cy="25" r="2.2" fill="#EBCB61"/>
+  <text x="41" y="23" fill="#22263D" font-family="system-ui,-apple-system,'PingFang SC',sans-serif" font-size="16" font-weight="700">找机场</text>
+</svg>

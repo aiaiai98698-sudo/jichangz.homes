@@ -1,0 +1,122 @@
+[
+  {
+    "id": "iepl",
+    "name": "IEPL 国际以太网专线",
+    "category": "线路机制",
+    "summary": "通过运营商二层/三层内网跨境传输，不经过公网国际出口，通常具备较低延迟抖动与较高传输可控性，但线路成本与单价较高。",
+    "limitations": "是否真实接入 IEPL 无法仅从机场套餐标题或单次测速截图确认；同品牌不同节点与不同档位套餐可能混用线路。",
+    "relatedIds": ["iplc", "bgp", "transit", "vless"]
+  },
+  {
+    "id": "iplc",
+    "name": "IPLC 国际专线",
+    "category": "线路机制",
+    "summary": "International Private Leased Circuit，点对点国际私有出租电路。品牌资料常用于高端或定制套餐说明，强调不经公网防火墙直出。",
+    "limitations": "品牌宣传“全 IPLC”不代表所有低价节点均为 IPLC，仍需核对具体套餐与节点落地属性。",
+    "relatedIds": ["iepl", "bgp", "native-ip"]
+  },
+  {
+    "id": "bgp",
+    "name": "BGP 多线调度与中转",
+    "category": "路由机制",
+    "summary": "通过边界网关协议（BGP）整合多家运营商入口并智能选路，再经国内中转服务器转发至境外落地节点，是主流中端机场常见的折中方案。",
+    "limitations": "BGP 入口质量取决于实际接入运营商与晚高峰带宽冗余，不等于专线。",
+    "relatedIds": ["transit", "direct", "iepl"]
+  },
+  {
+    "id": "direct",
+    "name": "直连线路",
+    "category": "线路机制",
+    "summary": "用户设备直接连接境外服务器 IP，不经过国内中转机或跨境专线，硬件成本低，但易受跨网路由绕道与晚高峰公网拥堵影响。",
+    "limitations": "部分廉价套餐会以直连或混合中转降低成本，单次白天测速不能反映晚高峰拥堵风险。",
+    "relatedIds": ["bgp", "transit", "latency"]
+  },
+  {
+    "id": "vless",
+    "name": "VLESS 协议",
+    "category": "代理协议",
+    "summary": "Xray / sing-box 生态广泛采用的轻量无状态传输协议，常配合 XTLS / Reality 或 TLS 使用，减少重复加密开销。",
+    "limitations": "机场支持 VLESS 并不代表全部旧版 Clash 内核客户端都能直接导入，需核对是否采用 Mihomo / Xray / sing-box 内核。",
+    "relatedIds": ["vmess", "trojan", "mihomo", "xray", "sing-box"]
+  },
+  {
+    "id": "trojan",
+    "name": "Trojan 协议",
+    "category": "代理协议",
+    "summary": "基于标准 TLS 1.3 握手特征伪装 HTTPS 流量的代理协议，在 Clash、Shadowrocket、sing-box 等全平台客户端中兼容性普遍较高。",
+    "limitations": "对服务器域名与证书配置要求严格，延迟表现仍取决于底层传输线路而非协议本身。",
+    "relatedIds": ["vless", "shadowsocks", "hysteria2"]
+  },
+  {
+    "id": "shadowsocks",
+    "name": "Shadowsocks (SS) 协议",
+    "category": "代理协议",
+    "summary": "经典加密 SOCKS5 代理协议（现代多用 AEAD 如 AES-256-GCM / ChaCha20 或 Shadowsocks 2022），几乎所有主流客户端与 2026-08-11 批测中多数机场均默认支持。",
+    "limitations": "在直连高干扰环境下抗识别能力较弱，通常需搭配中转或专线使用。",
+    "relatedIds": ["vless", "trojan", "mihomo"]
+  },
+  {
+    "id": "hysteria2",
+    "name": "Hysteria 2 协议",
+    "category": "代理协议",
+    "summary": "基于 QUIC / UDP 的高吞吐拥塞控制协议，在丢包率较高的弱网环境中常能维持更高单线程速率，需 Mihomo 或 sing-box 等现代内核支持。",
+    "limitations": "部分地区或企业网络会对 UDP 流量限速（QoS），此时需回退至基于 TCP/TLS 的协议。",
+    "relatedIds": ["vless", "mihomo", "sing-box"]
+  },
+  {
+    "id": "mihomo",
+    "name": "Mihomo（原 Clash.Meta）内核",
+    "category": "代理内核",
+    "summary": "目前 Clash Verge Rev、FlClash、Clash Nyanpasu、Stash、OpenClash 等主流桌面与路由客户端广泛采用的核心引擎，支持 Clash YAML、VLESS、Hysteria 2 与 Sniffer。",
+    "limitations": "已停更的原版 Clash 内核（Clash Premium）不支持 VLESS 与 Hysteria 2，需区分客户端内置的究竟是旧内核还是 Mihomo。",
+    "relatedIds": ["xray", "sing-box", "vless", "tun"]
+  },
+  {
+    "id": "sing-box",
+    "name": "sing-box 通用代理平台与内核",
+    "category": "代理内核",
+    "summary": "模块化现代网络代理平台，采用 JSON 配置格式，支持 VLESS、Hysteria 2、TUIC、ShadowTLS、TUN 与灵活路由规则，被 v2rayN、Hiddify、Karing、HomeProxy 等广泛集成。",
+    "limitations": "机场若仅下发 Clash YAML 订阅而不提供 sing-box JSON 或通用 URI，纯 sing-box 客户端需依赖订阅转换或平台自带解析器。",
+    "relatedIds": ["mihomo", "xray", "tun", "dns"]
+  },
+  {
+    "id": "xray",
+    "name": "Xray-core 内核",
+    "category": "代理内核",
+    "summary": "v2rayN、v2rayNG、PassWall2 等工具的传统主力核心，对 VLESS + XTLS-Vision 与 Reality 协议族支持最原生。",
+    "limitations": "部分机场 YAML 订阅中的复杂策略组规则需要外层客户端转译才能在 Xray-core 中完整运行。",
+    "relatedIds": ["vless", "vmess", "mihomo", "sing-box"]
+  },
+  {
+    "id": "tun",
+    "name": "TUN 虚拟网卡与系统代理",
+    "category": "接管机制",
+    "summary": "系统代理仅向操作系统注册 HTTP/SOCKS 端口，依赖应用主动读取；TUN 模式创建三层虚拟网卡接管几乎所有 TCP/UDP/ICMP 流量，适合终端、游戏及不遵循系统代理的软件。",
+    "limitations": "开启 TUN 通常需要管理员/Root 或系统网络扩展权限，且 DNS 劫持与分流规则配置不当易引发内网访问异常。",
+    "relatedIds": ["dns", "mihomo", "sing-box"]
+  },
+  {
+    "id": "dns",
+    "name": "DNS 解析与防泄漏机制",
+    "category": "基础协议",
+    "summary": "代理客户端中常见 Fake-IP 与 Redir-Host 两种 DNS 模式。Fake-IP 响应快但依赖客户端分流规则；DoH/DoT 加密查询可减少本地 ISP 污染。",
+    "limitations": "仅更改系统 DNS（如 8.8.8.8）不等于科学上网，也不能改变出口 IP 或解除服务地区限制。",
+    "relatedIds": ["tun", "mihomo", "native-ip"]
+  },
+  {
+    "id": "native-ip",
+    "name": "原生 IP、住宅 IP 与机房 IP",
+    "category": "IP 属性",
+    "summary": "机房 IP（IDC/ASN）成本低但易触发流媒体与 AI 风控；原生 IP 指广播注册地与服务器所在地一致的 IP；住宅 ISP IP 归属宽带运营商，风控评分通常更低。",
+    "limitations": "标称“原生 IP”不代表永久解锁 Netflix/ChatGPT/TikTok，平台风控策略随时变化，且单节点结果不能代表全站。",
+    "relatedIds": ["iplc", "dns", "bandwidth"]
+  },
+  {
+    "id": "bandwidth",
+    "name": "标称带宽、流量倍率、延迟与丢包",
+    "category": "性能指标",
+    "summary": "标称带宽（如 2.5Gbps）指单节点服务器端口上限，不等于用户端实际下载速度；流量倍率（如 ×1、×2、×0.5）决定实际扣减额度；RTT/HTTPS 延迟、抖动与丢包率共同决定交互流畅度。",
+    "limitations": "1 MB/s = 8 Mbps（十进制换算），测速截图中的平均速度与最高速度受本地宽带、线程数、测试后端与时段影响极大。",
+    "relatedIds": ["iepl", "direct", "native-ip"]
+  }
+]

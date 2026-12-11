@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0",
+  "auditedAt": "2026-12-11",
+  "sources": [
+    {
+      "sourceId": "src-v22",
+      "title": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+      "version": "V2.2 (2026-12-09)",
+      "type": "primary-brand-archive",
+      "records": "34 brands, 231 raw price rows, 816 keywords, 204 Q&As",
+      "status": "loaded-verified-structure",
+      "publicDisclosure": "user_supplied / vendor_reported; prices & saleStatus unverified externally"
+    },
+    {
+      "sourceId": "src-gsy-info",
+      "title": "主推光速云品牌信息.txt",
+      "version": "2026-11-30",
+      "type": "primary-brand-brief",
+      "records": "Guangsuyun 4 plans + AMM coupon + affiliate URL + feature summary",
+      "status": "loaded-with-plan-count-conflict",
+      "publicDisclosure": "Contains 4 plans vs 7 plans in V2.2/V29.0; conflict logged"
+    },
+    {
+      "sourceId": "src-clients-v2",
+      "title": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+      "version": "V2.0 (2026-12-09)",
+      "type": "client-knowledge-base",
+      "records": "28 clients across 6 platforms, 336 keywords, 84 Q&As",
+      "status": "loaded"
+    },
+    {
+      "sourceId": "src-ai-v1",
+      "title": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "version": "V1.0 (2026-12-09)",
+      "type": "ai-tools-knowledge-base",
+      "records": "45 AI tools across 8 categories, 540 keywords, 135 Q&As",
+      "status": "loaded"
+    },
+    {
+      "sourceId": "src-free-v1",
+      "title": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "version": "V1.0 (2026-12-09)",
+      "type": "free-resources-knowledge-base",
+      "records": "48 free resources across 8 categories, 576 keywords, 144 Q&As",
+      "status": "loaded"
+    },
+    {
+      "sourceId": "src-sd-v1",
+      "title": "通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0.txt",
+      "version": "V1.0 (2026-12-11)",
+      "type": "short-drama-knowledge-base",
+      "records": "40 short-drama tools across 6 categories, 480 keywords, 120 tool Q&As, 20 topic Q&As, 14-step workflow & 12-article pool",
+      "status": "loaded"
+    },
+    {
+      "sourceId": "src-matrix-v3",
+      "title": "通用全站内容矩阵生产系统 V3.0.txt",
+      "version": "V3.0 (2026-12-11)",
+      "type": "production-matrix-spec",
+      "records": "12 content matrices, S/A/B/C tiers, SEO/GEO/AEO rules",
+      "status": "loaded"
+    },
+    {
+      "sourceId": "src-charts-v2",
+      "title": "机场品牌图表样式.txt",
+      "version": "V2.0",
+      "type": "visualization-spec",
+      "records": "12 chart types & Dark Network Observatory design tokens",
+      "status": "loaded"
+    },
+    {
+      "sourceId": "src-fusion-v2",
+      "title": "八份知识资料融合补充指令 V2.0.txt",
+      "version": "V2.0 (2026-12-11)",
+      "type": "fusion-governance-spec",
+      "records": "Cross-library deduplication, authenticity & delivery governance",
+      "status": "loaded"
+    },
+    {
+      "sourceId": "src-speedtest-pkg",
+      "title": "机场测速实测资料包_2026-08-11_发布整理版_V2",
+      "version": "2026-08-12 V2",
+      "type": "evidence-screenshots",
+      "records": "16 manifest PNGs (2026-08-11 CST) + 2 Wuyou JPGs (2026-07-18 CST)",
+      "status": "archived-readonly-review-required"
+    },
+    {
+      "sourceId": "src-gsy-unlock-pkg",
+      "title": "光速云测试图解锁图",
+      "version": "2026-08-19",
+      "type": "evidence-screenshots-unsigned",
+      "records": "5 MiaoKo JPGs without visible brand name in header",
+      "status": "archived-attribution-pending"
+    }
+  ],
+  "missingOptionalSpecs": [
+    "上线前搜索引擎_SEO_GEO_AEO_基础设施初始化_V6.0.txt (未随包提供，按 V29.0 与 V3.0 内置要求落实)",
+    "高级预防性_SEO_GEO_AEO_全站审计_V2.0.txt (未随包提供，按 V29.0 第35节只读审计框架自建审计脚本)"
+  ]
+}

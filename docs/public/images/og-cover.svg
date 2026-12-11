@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none" role="img" aria-label="找机场 ZhaoJichang — 找机场，不靠猜">
+  <rect width="1200" height="630" fill="#FAFAF8"/>
+  <rect x="40" y="40" width="1120" height="550" rx="24" fill="#FFFFFF" stroke="#DFE2EA" stroke-width="2"/>
+  <rect x="84" y="88" width="64" height="64" rx="14" fill="#343B72"/>
+  <path d="M100 107H130L105 133H132" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="100" cy="107" r="3.5" fill="#EBCB61"/>
+  <circle cx="130" cy="107" r="3.5" fill="#EBCB61"/>
+  <circle cx="132" cy="133" r="4" fill="#EBCB61"/>
+  <text x="168" y="116" fill="#343B72" font-family="system-ui,-apple-system,'PingFang SC',sans-serif" font-size="22" font-weight="700">找机场 ZhaoJichang</text>
+  <text x="168" y="144" fill="#737994" font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="600">ZERO GUESSWORK EDITORIAL · jichangz.homes</text>
+  <text x="84" y="264" fill="#22263D" font-family="system-ui,-apple-system,'PingFang SC',sans-serif" font-size="60" font-weight="800">找机场，不靠猜。</text>
+  <text x="84" y="330" fill="#737994" font-family="system-ui,-apple-system,'PingFang SC',sans-serif" font-size="28" font-weight="500">查品牌、比价格、看证据、找适合自己的网络服务</text>
+  <rect x="84" y="400" width="220" height="68" rx="12" fill="#F0F1F6"/>
+  <text x="108" y="430" fill="#737994" font-family="system-ui,-apple-system,'PingFang SC',sans-serif" font-size="15">收录品牌档案</text>
+  <text x="108" y="456" fill="#343B72" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700">34 家 / 231 套餐</text>
+  <rect x="328" y="400" width="240" height="68" rx="12" fill="#F0F1F6"/>
+  <text x="352" y="430" fill="#737994" font-family="system-ui,-apple-system,'PingFang SC',sans-serif" font-size="15">核心决策工作台</text>
+  <text x="352" y="456" fill="#343B72" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700">Z-Finder &amp; Compare</text>
+  <rect x="592" y="400" width="260" height="68" rx="12" fill="#101827"/>
+  <text x="616" y="430" fill="#B3C0D1" font-family="system-ui,-apple-system,'PingFang SC',sans-serif" font-size="15">实测与来源证据</text>
+  <text x="616" y="456" fill="#EBCB61" font-family="system-ui,-apple-system,sans-serif" font-size="24" font-weight="700">Z-Evidence 可追溯</text>
+  <text x="84" y="544" fill="#737994" font-family="system-ui,-apple-system,'PingFang SC',sans-serif" font-size="17">中文机场发现与消费决策门户 · 客户端 · 网络百科 · AI 工具与短剧制作</text>
+</svg>

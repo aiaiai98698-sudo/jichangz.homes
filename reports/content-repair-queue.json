@@ -1,0 +1,14 @@
+[
+  {
+    "route": "/evidence/",
+    "reason": "18 archived screenshots review-required + 5 unsigned Guangsuyun MiaoKo JPGs attribution-pending",
+    "status": "awaiting-manual-review",
+    "action": "Manual image sign-off before promotional campaign verification"
+  },
+  {
+    "route": "/pricing/",
+    "reason": "231 plan records remain unverified against live brand checkout panels (0 live checks)",
+    "status": "awaiting-commercial-verification",
+    "action": "Verify live pricing & coupon AMM validity"
+  }
+]

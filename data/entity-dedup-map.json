@@ -1,0 +1,362 @@
+[
+  {
+    "entityId": "ai-chatgpt",
+    "shortDramaId": "sd-chatgpt",
+    "name": "ChatGPT",
+    "matchedAiToolId": "ai-chatgpt",
+    "matchedFreeResourceId": "chatgpt-free",
+    "primaryUrl": "/ai/#ai-chatgpt",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-claude",
+    "shortDramaId": "sd-claude",
+    "name": "Claude",
+    "matchedAiToolId": "ai-claude",
+    "matchedFreeResourceId": "claude-free",
+    "primaryUrl": "/ai/#ai-claude",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-gemini",
+    "shortDramaId": "sd-gemini",
+    "name": "Gemini",
+    "matchedAiToolId": "ai-gemini",
+    "matchedFreeResourceId": "gemini-free",
+    "primaryUrl": "/ai/#ai-gemini",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-deepseek",
+    "shortDramaId": "sd-deepseek",
+    "name": "DeepSeek",
+    "matchedAiToolId": "ai-deepseek",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-deepseek",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-kimi",
+    "shortDramaId": "sd-kimi",
+    "name": "Kimi",
+    "matchedAiToolId": "ai-kimi",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-kimi",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-doubao",
+    "shortDramaId": "sd-doubao",
+    "name": "豆包",
+    "matchedAiToolId": "ai-doubao",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-doubao",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-midjourney",
+    "shortDramaId": "sd-midjourney",
+    "name": "Midjourney",
+    "matchedAiToolId": "ai-midjourney",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-midjourney",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-chatgpt-image",
+    "shortDramaId": "sd-chatgpt-image",
+    "name": "ChatGPT Image",
+    "matchedAiToolId": "ai-chatgpt",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-chatgpt-image",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-firefly",
+    "shortDramaId": "sd-firefly",
+    "name": "Adobe Firefly",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/image/#sd-firefly",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-canva",
+    "shortDramaId": "sd-canva",
+    "name": "Canva",
+    "matchedAiToolId": "ai-canva",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-canva",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-flux",
+    "shortDramaId": "sd-flux",
+    "name": "FLUX",
+    "matchedAiToolId": "ai-flux",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-flux",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-comfyui",
+    "shortDramaId": "sd-comfyui",
+    "name": "ComfyUI",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/image/#sd-comfyui",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-kling",
+    "shortDramaId": "sd-kling",
+    "name": "可灵AI Kling",
+    "matchedAiToolId": "ai-kling-ai",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-kling",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-seedance",
+    "shortDramaId": "sd-seedance",
+    "name": "Seedance",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/video/#sd-seedance",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-vidu",
+    "shortDramaId": "sd-vidu",
+    "name": "Vidu",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/video/#sd-vidu",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-hailuo",
+    "shortDramaId": "sd-hailuo",
+    "name": "海螺AI Hailuo",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/video/#sd-hailuo",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-pixverse",
+    "shortDramaId": "sd-pixverse",
+    "name": "PixVerse",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/video/#sd-pixverse",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-wan",
+    "shortDramaId": "sd-wan",
+    "name": "通义万相 Wan",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/video/#sd-wan",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-runway",
+    "shortDramaId": "sd-runway",
+    "name": "Runway",
+    "matchedAiToolId": "ai-runway",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-runway",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-google-flow",
+    "shortDramaId": "sd-google-flow",
+    "name": "Google Flow / Veo",
+    "matchedAiToolId": "ai-google-flow",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-google-flow",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-luma",
+    "shortDramaId": "sd-luma",
+    "name": "Luma Dream Machine",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/video/#sd-luma",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-pika",
+    "shortDramaId": "sd-pika",
+    "name": "Pika",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/video/#sd-pika",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-jimeng",
+    "shortDramaId": "sd-jimeng",
+    "name": "即梦AI 短剧工作室",
+    "matchedAiToolId": "ai-jimeng",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-jimeng",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-ltx-studio",
+    "shortDramaId": "sd-ltx-studio",
+    "name": "LTX Studio",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/studio/#sd-ltx-studio",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-higgsfield",
+    "shortDramaId": "sd-higgsfield",
+    "name": "Higgsfield",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/studio/#sd-higgsfield",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-invideo",
+    "shortDramaId": "sd-invideo",
+    "name": "invideo AI",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/studio/#sd-invideo",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-synthesia",
+    "shortDramaId": "sd-synthesia",
+    "name": "Synthesia",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/studio/#sd-synthesia",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-elevenlabs",
+    "shortDramaId": "sd-elevenlabs",
+    "name": "ElevenLabs",
+    "matchedAiToolId": "ai-elevenlabs",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-elevenlabs",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-minimax-audio",
+    "shortDramaId": "sd-minimax-audio",
+    "name": "MiniMax Audio",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/audio/#sd-minimax-audio",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-suno",
+    "shortDramaId": "sd-suno",
+    "name": "Suno",
+    "matchedAiToolId": "ai-suno",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-suno",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "ai-udio",
+    "shortDramaId": "sd-udio",
+    "name": "Udio",
+    "matchedAiToolId": "ai-udio",
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/#ai-udio",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "audacity",
+    "shortDramaId": "sd-audacity",
+    "name": "Audacity",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": "audacity",
+    "primaryUrl": "/resources/#audacity",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-heygen",
+    "shortDramaId": "sd-heygen",
+    "name": "HeyGen",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/audio/#sd-heygen",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-adobe-podcast",
+    "shortDramaId": "sd-adobe-podcast",
+    "name": "Adobe Podcast",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/audio/#sd-adobe-podcast",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-jianying",
+    "shortDramaId": "sd-jianying",
+    "name": "剪映",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/editing/#sd-jianying",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-capcut",
+    "shortDramaId": "sd-capcut",
+    "name": "CapCut",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/editing/#sd-capcut",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-premiere",
+    "shortDramaId": "sd-premiere",
+    "name": "Adobe Premiere",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/editing/#sd-premiere",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-davinci-resolve",
+    "shortDramaId": "sd-davinci-resolve",
+    "name": "DaVinci Resolve",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/editing/#sd-davinci-resolve",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-whisper",
+    "shortDramaId": "sd-whisper",
+    "name": "Whisper",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/editing/#sd-whisper",
+    "distinctBoundaryNote": null
+  },
+  {
+    "entityId": "sd-topaz-video",
+    "shortDramaId": "sd-topaz-video",
+    "name": "Topaz Video",
+    "matchedAiToolId": null,
+    "matchedFreeResourceId": null,
+    "primaryUrl": "/ai/short-drama/editing/#sd-topaz-video",
+    "distinctBoundaryNote": null
+  }
+]

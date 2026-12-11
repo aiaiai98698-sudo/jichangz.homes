@@ -1,0 +1,10 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+.prod-candidate/
+.DS_Store
+*.log
+.env
+.env.*
+playwright-report/
+test-results/

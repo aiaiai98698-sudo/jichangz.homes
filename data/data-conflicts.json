@@ -1,0 +1,74 @@
+[
+  {
+    "conflictId": "conf-gsy-plan-count",
+    "brandId": "guangsuyun",
+    "field": "plans",
+    "summary": "光速云套餐档数不一致：V29.0 第13.1节与 V2.2 品牌清单均列 7 档套餐，而《主推光速云品牌信息.txt》仅列 4 档（缺少流光版 34元、量子版 68元、无界版 138元）。",
+    "resolution": "按用户确认口径，在品牌详情页完整展示 7 档套餐并注明 4 档独立资料差异；首页固定展示 4 档（极速版25元、量子版68元、轻量版99元/年、斯诺克147 147元/次）。",
+    "status": "resolved-documented"
+  },
+  {
+    "conflictId": "conf-gsy-evidence-triple",
+    "brandId": "guangsuyun",
+    "field": "performance & unlock evidence",
+    "summary": "光速云存在三组口径不同的性能/解锁资料：(1) V2.2/V29.0 2026-10-19 非晚高峰文字测速（无原图）；(2) 2026-08-11 14:32:56 CST MAI-TEST-BOT Shadowsocks 54节点测速 PNG（含 HK02=0B）；(3) 2026-08-19《光速云测试图解锁图》目录内 5 张 MiaoKo 截图（62节点 SS 与 70节点 Vless/AnyTLS），但图面标题已脱敏为 *.*.dev / ^^.com / *.com，无品牌文字标识。",
+    "resolution": "三组资料分栏展示且不混用：2026-08-11 PNG 标为 measured / review-required；2026-10-19 标为历史文字记录（无原图）；2026-08-19 5张 JPG 标为“图面未含品牌标识/待核归属”，仅在光速云证据争议区与 /evidence/ 归档。",
+    "status": "resolved-documented"
+  },
+  {
+    "conflictId": "conf-kuaili-url",
+    "brandId": "kuaili",
+    "field": "registrationUrl & resetPeriod",
+    "summary": "V2.2 原文曾存在重复前缀 `https://https://` 历史错误，附录 A 已记录修正为 `https://work.kuailicloud.cc/#/?code=AiqyM8oG` ；另年付30GB档未注明流量重置周期，第三方订阅仅限一次性套餐。",
+    "resolution": "启用修正后的 URL，原错链仅在证据/冲突表追溯；年付30GB流量重置周期保留未知，第三方订阅限制在兼容说明中明确标注。",
+    "status": "resolved-documented"
+  },
+  {
+    "conflictId": "conf-wavenet-missing-traffic",
+    "brandId": "wavenet",
+    "field": "plans.trafficGB",
+    "summary": "浪网（33号）原表 6 个周期的“浪网 入门”行流量列缺失（4列错位导致“每月”落入流量列），且整体属于历史档案。",
+    "resolution": "程序解析时将缺失流量严格置为 null，不将“每月”当作流量额度，且不纳入现行低价榜。",
+    "status": "resolved-documented"
+  },
+  {
+    "conflictId": "conf-kexinyun-date",
+    "brandId": "kexinyun",
+    "field": "evidence.observedAt",
+    "summary": "可信云-节点测速实测.png 图片底部仅清晰显示 15:32:35 CST，完整年月日被截断，由 2026-08-11 压缩包批次推断。",
+    "resolution": "在 /evidence/ 与可信云页面明确标注 dateConfidence: date-inferred-from-batch-time-visible-in-image。",
+    "status": "pending-external-check"
+  },
+  {
+    "conflictId": "conf-wuyou-extra-images",
+    "brandId": "worryfree",
+    "field": "evidence & clientCompatibility",
+    "summary": "测速资料包中额外附带 2 张未写入 speedtest-manifest.json 的 2026-07-18 无忧链接 JPG 截图；且 V2.2 提示第三方订阅旧汇总与专属客户端正文存在冲突。",
+    "resolution": "2 张截图一并归档于 /evidence/ 与无忧链接页并标注包外附带快照；客户端兼容性保留 conflict 状态。",
+    "status": "resolved-documented"
+  },
+  {
+    "conflictId": "conf-historical-brands-4",
+    "brandId": "yuzoucloud,lingdongcloud,wavenet,edgenova",
+    "field": "operatingStatus & saleStatus",
+    "summary": "宇宙云、灵动云、浪网、边缘节点在 V2.2 附录 A 中标记为历史档案，现行价格与运营状态未确认。",
+    "resolution": "全部保留完整历史档案与价格表，标为 historical，不生成激活推广按钮，不纳入现行价格排行榜。",
+    "status": "resolved-documented"
+  },
+  {
+    "conflictId": "conf-roxi-contradiction",
+    "brandId": "roxi",
+    "field": "registrationUrl & freeTierLimit",
+    "summary": "V2.2 开头已列 https://www.roxi123.us/leon 与 2026 运营记载，但末尾旧缺失列表仍写未获取；免费档每日限额未明。",
+    "resolution": "保留已提供的注册入口与 leon 邀请码记录，同时注明归属、折扣与免费日限额待核验。",
+    "status": "resolved-documented"
+  },
+  {
+    "conflictId": "conf-cross-site-dedup",
+    "brandId": "all",
+    "field": "cross-site originality check",
+    "summary": "V29.0 第33节要求如可访问此前项目文件则执行跨站内容查重，当前本地工作区未提供其他历史站点的本地目录。",
+    "resolution": "如实记录“无法访问此前项目源码，未执行跨站查重”，禁止虚构查重率报告。",
+    "status": "blocked-no-source-access"
+  }
+]

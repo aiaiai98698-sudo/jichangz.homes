@@ -1,0 +1,101 @@
+[
+  {
+    "step": 1,
+    "code": "01",
+    "title": "内容策划与题材研究",
+    "summary": "确定原创题材、目标受众、发布平台、集数、每集时长、视觉风格（AI漫剧或真人风格）与总预算边界，核查素材与改编权利范围。",
+    "inputs": ["原创灵感或已获授权小说大纲", "目标平台画幅规范", "初始预算上限"],
+    "outputs": ["立项说明卡", "权利边界核查表"],
+    "humanCheck": "核查是否涉及受保护原作、真人肖像或禁止题材；禁止以“必爆款/保收益”作为立项假设。",
+    "failureHandling": "权利不清时暂停剧本开发，改用完全原创虚构设定。",
+    "toolIds": ["sd-chatgpt", "sd-claude", "sd-deepseek"]
+  },
+  {
+    "step": 2,
+    "code": "02",
+    "title": "剧本、人物及分集设计",
+    "summary": "输出一句话梗概、世界设定、人物目标与冲突曲线，按场次编写分集剧本与对白，确保每集具备独立叙事推进与结尾钩子。",
+    "inputs": ["立项卡", "角色关系草图"],
+    "outputs": ["分集大纲", "分场剧本（含场次/地点/动作/对白）"],
+    "humanCheck": "逐场删减重复解释，统一人物称谓，核对剧本逻辑与情绪节奏。",
+    "failureHandling": "若模型输出脱离人设，拆小场次提示词并附前情摘要重新生成。",
+    "toolIds": ["sd-chatgpt", "sd-claude", "sd-gemini", "sd-deepseek", "sd-kimi", "sd-doubao"]
+  },
+  {
+    "step": 3,
+    "code": "03",
+    "title": "角色资产及一致性锁定",
+    "summary": "为每位原创角色建立唯一 characterId，生成正面/侧面/全身定妆参考图，锁定发型、服饰、年龄段、道具与允许的变化范围。",
+    "inputs": ["人物小传", "美术风格参考"],
+    "outputs": ["角色设定表（CH01_v01）", "三视图/定妆参考图"],
+    "humanCheck": "比对五官特征、服饰细节与道具比例，严禁使用未经授权的真人肖像。",
+    "failureHandling": "发现脸型或服装漂移时补充特征锚点词或采用局部重绘，保留新版本号。",
+    "toolIds": ["sd-midjourney", "sd-chatgpt-image", "sd-adobe-firefly", "sd-canva", "sd-flux", "sd-comfyui"]
+  },
+  {
+    "step": 4,
+    "code": "04",
+    "title": "场景、分镜及镜头清单",
+    "summary": "建立固定空间布局与光线方向档案，将剧本拆解为带唯一 shotId 的镜头表，并用静态分镜图制作动态预演粗剪。",
+    "inputs": ["分场剧本", "角色参考图", "场景档案"],
+    "outputs": ["分镜表（SC_SH 编号）", "静态动态预演粗剪（Animatic）"],
+    "humanCheck": "先验证总时长、节奏与视线轴线合理，再进入付费视频生成阶段，减少盲目扣费。",
+    "failureHandling": "空间跳变时调整机位角度或在分镜表插入过渡空镜。",
+    "toolIds": ["sd-midjourney", "sd-flux", "sd-comfyui", "sd-jimeng-studio", "sd-ltx-studio"]
+  },
+  {
+    "step": 5,
+    "code": "05",
+    "title": "AI视频生成及连续性检查",
+    "summary": "分批生成 3–8 秒短镜头，优先测试关键动作与主体参考镜，逐镜登记模型版本、参考图、积分消耗与废片返工原因。",
+    "inputs": ["首尾帧或角色/场景参考图", "镜头提示词"],
+    "outputs": ["候选视频片段（SD01_E01_SC02_SH003_v02.mp4）", "生成台账"],
+    "humanCheck": "逐镜核查脸部漂移、肢体畸变、道具消失与背景闪烁，记录有效镜头率。",
+    "failureHandling": "复杂动作变形时拆分为两个简单镜头或降低运镜幅度，不强行用补帧掩盖缺陷。",
+    "toolIds": ["sd-kling", "sd-seedance", "sd-vidu", "sd-hailuo", "sd-pixverse", "sd-wan", "sd-runway", "sd-google-flow-veo", "sd-luma", "sd-pika", "sd-higgsfield"]
+  },
+  {
+    "step": 6,
+    "code": "06",
+    "title": "配音、背景音乐及音效",
+    "summary": "为角色分配固定音色参数或真人录音，单独建立对白、环境音、音效与配乐音轨，核对口型时长、BGM 音量压低及音乐商用授权。",
+    "inputs": ["定稿台词文本", "片段时长清单"],
+    "outputs": ["对白音轨（VO_CH01.wav）", "多轨音频工程", "音色与音乐授权记录"],
+    "humanCheck": "人工审校多音字发音与台词节奏；未经授权禁止克隆真人声音。",
+    "failureHandling": "口型不同步时微调语速、断句或改用切镜反应画面遮盖口部。",
+    "toolIds": ["sd-elevenlabs", "sd-minimax-audio", "sd-suno", "sd-udio", "sd-audacity", "sd-heygen", "sd-adobe-podcast"]
+  },
+  {
+    "step": 7,
+    "code": "07",
+    "title": "剪辑、字幕与画质交付",
+    "summary": "时间线粗剪与精剪、统一调色、识别与人工校对双语/中文字幕、安全区检查，按需进行局部超分降噪并导出成片。",
+    "inputs": ["验收镜头片段", "多轨音频", "字幕文件"],
+    "outputs": ["母版成片", "工程归档包"],
+    "humanCheck": "校对人名、断句与平台安全区（避免字幕被竖屏按钮遮挡）。",
+    "failureHandling": "清晰度不足时回查原始导出码率，不依赖超分工具“凭空还原”细节。",
+    "toolIds": ["sd-jianying", "sd-capcut", "sd-premiere", "sd-davinci", "sd-whisper", "sd-topaz-video", "sd-invideo-ai", "sd-synthesia"]
+  },
+  {
+    "step": 8,
+    "code": "08",
+    "title": "版权、审核及发行准备",
+    "summary": "汇总剧本、肖像、音色、配乐、字体及工具输出权属记录，按目标发布平台与司法辖区规则添加显式 AI 合成标识。",
+    "inputs": ["权利台账", "目标平台创作者规范"],
+    "outputs": ["发行前权利核查单", "带合规 AI 标识的发布版本"],
+    "humanCheck": "确认免费额度/去水印不等于可商用，不移除法定元数据标识。",
+    "failureHandling": "某项第三方素材授权存疑时替换成合规 CC0 或原创素材后再提交审核。",
+    "toolIds": ["sd-adobe-firefly", "sd-canva"]
+  },
+  {
+    "step": 9,
+    "code": "09",
+    "title": "制作成本及返工复盘",
+    "summary": "统计总生成秒数、废片返工系数、会员分摊、音频外包与人工工时，计算真实有效每秒成本，修正下一集工作流参数。",
+    "inputs": ["生成日志", "实际账单", "验收镜头清单"],
+    "outputs": ["单集成本决算表", "返工原因分布记录"],
+    "humanCheck": "严格区分估算假设与真实账单，不虚构收益或播放量预期。",
+    "failureHandling": "返工系数高于预期时回溯第 3、4 步加强静态预演与参考约束。",
+    "toolIds": []
+  }
+]

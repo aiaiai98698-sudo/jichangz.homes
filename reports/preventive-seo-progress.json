@@ -1,0 +1,380 @@
+{
+  "auditStandard": "高级预防性 SEO / GEO / AEO 全站审计 V2.0（复测后定版）",
+  "project": "找机场 ZhaoJichang",
+  "domain": "https://jichangz.homes",
+  "auditedAt": "2026-12-11T17:28:00+08:00",
+  "mode": "POST_REMEDIATION_RETEST",
+  "indexableDevState": false,
+  "deploymentAuthorized": false,
+  "htmlPagesBuilt": 86,
+  "prodCandidateSitemapUrls": 84,
+  "pagefindIndexedPages": 84,
+  "pagefindIndexedWords": 28190,
+  "statusCounts": {
+    "PASS": 23,
+    "BLOCKED": 5,
+    "WARN": 2
+  },
+  "openActionableFindingsCounts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 1,
+    "P3": 1
+  },
+  "fixedFindingsCount": 9,
+  "scores": {
+    "scoreType": "暂定（复测含本地 E1-E3 与生产候选 E2 实测，不含 E4 线上与站长平台）",
+    "applicableWeight": 100,
+    "evaluatedWeight": 87,
+    "unmeasuredWeight": 13,
+    "earnedWeight": 83.0,
+    "overallCoveragePct": 87.0,
+    "measuredHealthScorePct": 95.4,
+    "dimensions": [
+      {
+        "dimension": "crawl_index_canonical",
+        "label": "1. 抓取、索引、规范化、Sitemap 与 Robots",
+        "weight": 25,
+        "applicableWeight": 25,
+        "evaluatedWeight": 22,
+        "unmeasuredWeight": 3,
+        "earnedWeight": 22.0,
+        "coveragePct": 88.0,
+        "measuredScorePct": 100.0,
+        "weightedContribution": 22.0
+      },
+      {
+        "dimension": "originality_compliance",
+        "label": "2. 内容真实性、原创差异化与商业合规",
+        "weight": 20,
+        "applicableWeight": 20,
+        "evaluatedWeight": 16,
+        "unmeasuredWeight": 4,
+        "earnedWeight": 16.0,
+        "coveragePct": 80.0,
+        "measuredScorePct": 100.0,
+        "weightedContribution": 16.0
+      },
+      {
+        "dimension": "geo_aeo_completeness",
+        "label": "3. GEO / AEO 与内容完整性",
+        "weight": 20,
+        "applicableWeight": 20,
+        "evaluatedWeight": 17,
+        "unmeasuredWeight": 3,
+        "earnedWeight": 17.0,
+        "coveragePct": 85.0,
+        "measuredScorePct": 100.0,
+        "weightedContribution": 17.0
+      },
+      {
+        "dimension": "eeat_facts_evidence",
+        "label": "4. E-E-A-T、事实可验证性与证据追溯",
+        "weight": 15,
+        "applicableWeight": 15,
+        "evaluatedWeight": 15,
+        "unmeasuredWeight": 0,
+        "earnedWeight": 11.0,
+        "coveragePct": 100.0,
+        "measuredScorePct": 73.33,
+        "weightedContribution": 11.0
+      },
+      {
+        "dimension": "head_schema_serp",
+        "label": "5. HTML Head、结构化数据与 SERP 呈现",
+        "weight": 10,
+        "applicableWeight": 10,
+        "evaluatedWeight": 8,
+        "unmeasuredWeight": 2,
+        "earnedWeight": 8.0,
+        "coveragePct": 80.0,
+        "measuredScorePct": 100.0,
+        "weightedContribution": 8.0
+      },
+      {
+        "dimension": "mobile_perf_search_deploy",
+        "label": "6. 移动端体验、性能、Pagefind 与部署准备",
+        "weight": 10,
+        "applicableWeight": 10,
+        "evaluatedWeight": 9,
+        "unmeasuredWeight": 1,
+        "earnedWeight": 9.0,
+        "coveragePct": 90.0,
+        "measuredScorePct": 100.0,
+        "weightedContribution": 9.0
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHK-IDX-01",
+      "dim": "crawl_index_canonical",
+      "name": "开发态 local noindex 与 robots 生效",
+      "weight": 4,
+      "tier": "E3",
+      "status": "PASS",
+      "note": "86/86 dist HTML 含 noindex,nofollow；/robots.txt HTTP 200 Disallow: /"
+    },
+    {
+      "id": "CHK-IDX-02",
+      "dim": "crawl_index_canonical",
+      "name": "生产候选 INDEXABLE=true 分层规则",
+      "weight": 4,
+      "tier": "E2",
+      "status": "PASS",
+      "note": ".prod-candidate: 84页 index,follow；/search/ 与 404.html 为 noindex,nofollow"
+    },
+    {
+      "id": "CHK-CANON-01",
+      "dim": "crawl_index_canonical",
+      "name": "全站 Canonical 与 og:url 自引用一致",
+      "weight": 4,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "86/86 HTML 含唯一规范 canonical 与 og:url，0旧域名泄漏"
+    },
+    {
+      "id": "CHK-404-01",
+      "dim": "crawl_index_canonical",
+      "name": "未知路径真实 HTTP 404（禁止回首页200）",
+      "weight": 3,
+      "tier": "E3",
+      "status": "PASS",
+      "note": "/non-existent-check-404/ 返回 HTTP 404"
+    },
+    {
+      "id": "CHK-LINK-ORPHAN",
+      "dim": "crawl_index_canonical",
+      "name": "全站内链覆盖与孤岛页检测",
+      "weight": 4,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "已整合 /reviews/ -> /brands/ 301，orphanPages=[]，0死链"
+    },
+    {
+      "id": "CHK-SITEMAP-PROD",
+      "dim": "crawl_index_canonical",
+      "name": "生产候选 sitemap.xml 字段与排除项",
+      "weight": 3,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "84/84 URL 具备真实 frontmatter lastmod，排除 /search/、404 与 /reviews/"
+    },
+    {
+      "id": "CHK-LIVE-CRAWL",
+      "dim": "crawl_index_canonical",
+      "name": "公网域名 301/HTTPS/DNS 实测",
+      "weight": 3,
+      "tier": "E4",
+      "status": "BLOCKED",
+      "note": "未授权公网部署，站点未上线"
+    },
+    {
+      "id": "CHK-ORIG-BRANDS",
+      "dim": "originality_compliance",
+      "name": "34家品牌页正文 8-gram 原创差异化",
+      "weight": 5,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "34家品牌两两 8-gram Jaccard >= 0.45 降至 0 组"
+    },
+    {
+      "id": "CHK-ORIG-HUBS",
+      "dim": "originality_compliance",
+      "name": "专题与工具页正文意图隔离",
+      "weight": 4,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "全部专题/工具页两两 8-gram Jaccard >= 0.45 降至 0 组"
+    },
+    {
+      "id": "CHK-AFF-COMPLY",
+      "dim": "originality_compliance",
+      "name": "推广链接原始 URL 与 rel 属性合规",
+      "weight": 4,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "77/77 处推广外链全量携带 nofollow sponsored，missing_rel=0"
+    },
+    {
+      "id": "CHK-GSY-LOCK",
+      "dim": "originality_compliance",
+      "name": "光速云第一推荐与固定四档锁定",
+      "weight": 3,
+      "tier": "E1",
+      "status": "PASS",
+      "note": "首页固定四档（25/月、68/月、99/年、147/次）静止展示"
+    },
+    {
+      "id": "CHK-CROSS-SITE",
+      "dim": "originality_compliance",
+      "name": "跨站正文查重（jichangz.blog/s.homes/l.homes）",
+      "weight": 4,
+      "tier": "E2",
+      "status": "BLOCKED",
+      "note": "无其他站本地代码目录及抓取授权"
+    },
+    {
+      "id": "CHK-SSR-HTML",
+      "dim": "geo_aeo_completeness",
+      "name": "禁用 JS 下静态 HTML 正文可提取性",
+      "weight": 5,
+      "tier": "E3",
+      "status": "PASS",
+      "note": "静态 SSR 正文与 H1 完整，全站 <ClientOnly>=0"
+    },
+    {
+      "id": "CHK-THIN-PAGES",
+      "dim": "geo_aeo_completeness",
+      "name": "非404专题页内容深度与空白检测",
+      "weight": 4,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "/scenarios/ 2083 汉字、/ai/short-drama/troubleshooting/ 2129 汉字"
+    },
+    {
+      "id": "CHK-AEO-DIRECT",
+      "dim": "geo_aeo_completeness",
+      "name": "Answer-First 结论与 707 问答结构化",
+      "weight": 4,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "各专题与品牌页前置直接结论、表格及实体关系索引"
+    },
+    {
+      "id": "CHK-AI-SHORTDRAMA",
+      "dim": "geo_aeo_completeness",
+      "name": "AI工具(45)/免费资源(48)/短剧(40) 去重与工具校验",
+      "weight": 4,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "195->173 实体去重与 7/7 计算器边界单测全部通过"
+    },
+    {
+      "id": "CHK-AI-SEARCH",
+      "dim": "geo_aeo_completeness",
+      "name": "外部 AI 搜索实际抓取与引用验证",
+      "weight": 3,
+      "tier": "E4",
+      "status": "BLOCKED",
+      "note": "未部署公网"
+    },
+    {
+      "id": "CHK-FACT-TRACE",
+      "dim": "eeat_facts_evidence",
+      "name": "374 条事实/来源台账/9 项冲突透明记录",
+      "weight": 4,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "SOURCE-REGISTRY.json 与 data-conflicts.json 完整可溯源"
+    },
+    {
+      "id": "CHK-EVIDENCE-IMG",
+      "dim": "eeat_facts_evidence",
+      "name": "23 张测速截图可用性与人工复核状态",
+      "weight": 4,
+      "tier": "E3",
+      "status": "WARN",
+      "note": "滚动 E3 brokenImgs=[]、HEAD 200；18+5 张截图待人工签字复核"
+    },
+    {
+      "id": "CHK-TRUST-PAGES",
+      "dim": "eeat_facts_evidence",
+      "name": "可信度中心与三栏 Footer 法务页完备",
+      "weight": 3,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "10 个信任与法务页面可访问（P3 可选补 h2）"
+    },
+    {
+      "id": "CHK-PLAN-VERIFY",
+      "dim": "eeat_facts_evidence",
+      "name": "231 套餐外部实时在售核验与关键词真实搜索量",
+      "weight": 4,
+      "tier": "E2",
+      "status": "WARN",
+      "note": "待上线前人工核验实时在售与关键词搜索量（已诚实标注）"
+    },
+    {
+      "id": "CHK-HEAD-META",
+      "dim": "head_schema_serp",
+      "name": "唯一 Title / Description / H1 / lang=zh-CN",
+      "weight": 3,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "86页零重复 Title/Desc/H1"
+    },
+    {
+      "id": "CHK-SCHEMA-JSONLD",
+      "dim": "head_schema_serp",
+      "name": "JSON-LD 解析与零虚假评分 / FAQPage",
+      "weight": 3,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "68 页输出 FAQPage JSON-LD，E3 实测与可见 DOM 一致且零虚假评分"
+    },
+    {
+      "id": "CHK-SERP-OG",
+      "dim": "head_schema_serp",
+      "name": "Open Graph / Twitter 标签与图像格式",
+      "weight": 2,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "og:image 已升级 1200x630 PNG（HTTP 200 image/png）+ summary_large_image"
+    },
+    {
+      "id": "CHK-SERP-LIVE",
+      "dim": "head_schema_serp",
+      "name": "线上 Rich Results Test 实测",
+      "weight": 2,
+      "tier": "E4",
+      "status": "BLOCKED",
+      "note": "未公网部署"
+    },
+    {
+      "id": "CHK-MOBILE-VIEW",
+      "dim": "mobile_perf_search_deploy",
+      "name": "响应式视口、0控制台报错与图片尺寸/Alt",
+      "weight": 3,
+      "tier": "E3",
+      "status": "PASS",
+      "note": "70/70 视口无溢出、0 console error、滚动实测 brokenImgs=[]"
+    },
+    {
+      "id": "CHK-LAB-CWV",
+      "dim": "mobile_perf_search_deploy",
+      "name": "本地实验室 LCP / CLS（区别于现场 CrUX）",
+      "weight": 2,
+      "tier": "E3",
+      "status": "PASS",
+      "note": "本地 LCP <= 1284ms、CLS <= 0.0002"
+    },
+    {
+      "id": "CHK-PAGEFIND",
+      "dim": "mobile_perf_search_deploy",
+      "name": "Pagefind 1.6.0 中文全文检索与搜索页 noindex",
+      "weight": 2,
+      "tier": "E3",
+      "status": "PASS",
+      "note": "84页/28190词索引，13/13 实测查询命中"
+    },
+    {
+      "id": "CHK-DEPLOY-CONF",
+      "dim": "mobile_perf_search_deploy",
+      "name": "Apache .htaccess 与 CF Pages 配置就绪度",
+      "weight": 2,
+      "tier": "E2",
+      "status": "PASS",
+      "note": "Apache .htaccess 含 301 与上线局部 noindex 保护规则；CF _headers/_redirects 就绪"
+    },
+    {
+      "id": "CHK-CRUX-FIELD",
+      "dim": "mobile_perf_search_deploy",
+      "name": "真实用户 CrUX 与 GSC / Bing 站长后台",
+      "weight": 1,
+      "tier": "E4",
+      "status": "BLOCKED",
+      "note": "未上线无现场流量"
+    }
+  ]
+}

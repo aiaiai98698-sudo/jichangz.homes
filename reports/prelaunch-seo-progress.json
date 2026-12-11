@@ -1,0 +1,27 @@
+{
+  "project": "找机场 ZhaoJichang",
+  "domain": "https://jichangz.homes",
+  "stage": "local-pass / production-build-ready",
+  "indexable": true,
+  "urlScopeCount": 86,
+  "sitemapUrls": 84,
+  "pillarsStatus": {
+    "A_contentIntegrity": {
+      "status": "PASS",
+      "note": "86 built HTML bodies parsed; 2 manual verification queues recorded."
+    },
+    "B_technicalSeoGeoAeo": {
+      "status": "PASS",
+      "note": "indexable=true, sitemap=84, lastmod=84/84, canonical=100%."
+    },
+    "C_linksAssetsUx": {
+      "status": "PASS",
+      "note": "0 orphan pages, 0 broken affiliate rels, og:image PNG verified."
+    },
+    "D_deploySearchPlatforms": {
+      "status": "ready-for-live-platform-submit",
+      "note": "Apache/CF configs & IndexNow --dry-run ready; GSC/Bing/Baidu submit happens post-host push."
+    }
+  },
+  "updatedAt": "2026-12-11"
+}
